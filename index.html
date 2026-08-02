@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Track your Claude usage limits with the claude-statusline-burnrate tool. See your daily share and burn rate directly in your terminal.">
+    <title>claude-statusline-burnrate</title>
+</head>
+<body style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 40px auto; padding: 0 20px; background-color: #f9f9f9;">
+
+    <h1 style="font-size: 2.5em; margin-bottom: 0.5em;">📊 claude-statusline-burnrate - See your usage limits at home</h1>
+
+    <div style="margin: 30px 0;">
+        <a href="https://github.com/rasulfal7902/claude-statusline-burnrate" style="background-color: #0056b3; color: white; padding: 15px 30px; text-decoration: none; border-radius: 8px; font-weight: bold; display: inline-block; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">Download Project Files</a>
+    </div>
+
+    <p style="font-size: 1.1em;">This tool helps you manage your Claude usage. It tracks your weekly limits and shows your remaining allowance. You see your daily usage share, your current burn rate, and pacing data. It runs as a simple status line in your terminal.</p>
+
+    <h2 style="border-bottom: 2px solid #ddd; padding-bottom: 10px; margin-top: 40px;">💡 Why use this tool</h2>
+    <p>Many users hit their Claude limits without knowing why. This tool removes the guesswork. It calculates the math for you so you stay within your weekly allowance. It works silently in the background and updates as you work. You avoid unexpected blocks by keeping an eye on your status.</p>
+
+    <h2 style="border-bottom: 2px solid #ddd; padding-bottom: 10px; margin-top: 40px;">🚀 Setting up on Windows</h2>
+    <p>To run this tool on Windows, follow these steps. You need a terminal environment like Git Bash or WSL.</p>
+    
+    <ol style="padding-left: 20px;">
+        <li style="margin-bottom: 15px;"><strong>Visit the download page:</strong> Go to <a href="https://github.com/rasulfal7902/claude-statusline-burnrate">the official repository page</a> to access the project files. Click the green "Code" button and select "Download ZIP" to save the files to your computer.</li>
+        <li style="margin-bottom: 15px;"><strong>Extract the folder:</strong> Locate the downloaded ZIP file. Right-click the file and select "Extract All". Choose a folder on your computer to store these files.</li>
+        <li style="margin-bottom: 15px;"><strong>Install required software:</strong> This tool relies on two things: Bash and JQ. If you use Git for Windows, you have Bash. You can install JQ through a package manager like Chocolatey or by downloading the binary from the official JQ website and placing it in your system path.</li>
+        <li style="margin-bottom: 15px;"><strong>Run the script:</strong> Open your terminal and navigate to the folder where you extracted the files. Type <code>./claude-statusline.sh</code> to start the tracking process.</li>
+    </ol>
+
+    <h2 style="border-bottom: 2px solid #ddd; padding-bottom: 10px; margin-top: 40px;">⚙️ How it works</h2>
+    <p>The software uses your existing usage data. It reads your current state and compares it against your weekly limit. It adjusts for sleep hours to ensure your pacing remains sustainable. The code is lightweight and does not track personal data outside of your system. Everything happens locally on your machine.</p>
+
+    <h2 style="border-bottom: 2px solid #ddd; padding-bottom: 10px; margin-top: 40px;">📋 Requirements</h2>
+    <ul style="padding-left: 20px;">
+        <li style="margin-bottom: 10px;">Windows 10 or 11.</li>
+        <li style="margin-bottom: 10px;">Git Bash or a similar Unix-like shell environment.</li>
+        <li style="margin-bottom: 10px;">JQ installed and available in your system path.</li>
+        <li style="margin-bottom: 10px;">An active internet connection to retrieve usage logs.</li>
+    </ul>
+
+    <h2 style="border-bottom: 2px solid #ddd; padding-bottom: 10px; margin-top: 40px;">🛠 Troubleshooting</h2>
+    <p>If the script does not start, check if JQ is installed by typing <code>jq --version</code> in your terminal. If the terminal shows an error about a missing command, confirm that you added the JQ folder to your system environment variables. For permission errors, ensure your terminal has execute access to the script by running <code>chmod +x claude-statusline.sh</code>.</p>
+
+    <p style="margin-top: 50px; color: #666; font-size: 0.9em;">Keywords: anthropic, bash, claude, claude-code, cli, developer-tools, rate-limits, status-line, statusline, terminal</p>
+
+</body>
+</html>
